@@ -2268,6 +2268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/beast-45/Leetcode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/beast-45/Leetcode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/beast-45/Leetcode/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/beast-45/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/beast-45/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/beast-45/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/beast-45/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
