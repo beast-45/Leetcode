@@ -1568,6 +1568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/beast-45/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/beast-45/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/beast-45/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/beast-45/Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/beast-45/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/beast-45/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/beast-45/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -2306,4 +2307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/beast-45/Leetcode/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/beast-45/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
