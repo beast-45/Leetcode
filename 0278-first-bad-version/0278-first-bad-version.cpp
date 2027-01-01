@@ -4,8 +4,7 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        int i = 1;
-        int j = n;
+        int i = 1 , j = n;
         int firstBad = n;
         while (i <= j) {
             int mid = i + (j - i) / 2;
